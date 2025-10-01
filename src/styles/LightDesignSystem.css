@@ -1,0 +1,560 @@
+/* SongStar Light & Sleek Design System */
+
+/* FORCE WHITE BACKGROUND EVERYWHERE */
+html {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+body {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #2c3e50 !important;
+}
+
+#root {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+.App {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+/* Force light background everywhere */
+* {
+  background-color: transparent !important;
+}
+
+html, body, #root, .App {
+  background-color: #ffffff !important;
+  background: #ffffff !important;
+}
+
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  background-color: #ffffff !important;
+  background: #ffffff !important;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+  color: #1c1e21;
+  line-height: 1.34;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #ffffff !important;
+  background: #ffffff !important;
+  color: #1c1e21 !important;
+}
+
+#root {
+  background-color: #ffffff !important;
+  background: #ffffff !important;
+  min-height: 100vh;
+  width: 100%;
+  color: #1c1e21 !important;
+}
+
+.App {
+  background-color: #ffffff !important;
+  background: #ffffff !important;
+  min-height: 100vh;
+  width: 100%;
+  color: #1c1e21 !important;
+}
+
+/* Layout */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #ffffff;
+}
+
+/* Add subtle gray section backgrounds */
+.section-bg {
+  background: #f0f2f5;
+  border-radius: 6px;
+  padding: 16px;
+  margin: 12px 0;
+}
+
+.divider {
+  height: 1px;
+  background: #dadde1;
+  margin: 16px 0;
+}
+
+/* Cards - Modern style */
+.card {
+  background: #ffffff;
+  border: 1px solid #dadde1;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  border-color: #ccd0d5;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e4e6ea;
+}
+
+/* Typography - Google/Facebook style */
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1c1e21;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1c1e21;
+  margin: 0 0 16px 0;
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1c1e21;
+  margin: 0 0 12px 0;
+}
+
+h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1c1e21;
+  margin: 0 0 8px 0;
+}
+
+p {
+  color: #65676b;
+  margin: 0 0 12px 0;
+  font-size: 0.9375rem;
+}
+
+/* Buttons - Google/Facebook style */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  outline: none;
+  min-height: 36px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.btn-primary {
+  background: #1877f2;
+  color: #ffffff !important;
+  border: 1px solid #1877f2;
+}
+
+.btn-primary:hover {
+  background: #166fe5;
+  border: 1px solid #166fe5;
+  color: #ffffff !important;
+}
+
+.btn-secondary {
+  background: #f0f2f5;
+  color: #1c1e21 !important;
+  border: 1px solid #dadde1;
+}
+
+.btn-secondary:hover {
+  background: #e4e6ea;
+  border: 1px solid #ccd0d5;
+  color: #1c1e21 !important;
+}
+
+.btn-success {
+  background: #42b883;
+  color: #ffffff !important;
+  border: 1px solid #42b883;
+}
+
+.btn-success:hover {
+  background: #369870;
+  border: 1px solid #369870;
+  color: #ffffff !important;
+}
+
+.btn-danger {
+  background: #e41e3f;
+  color: #ffffff !important;
+  border: 1px solid #e41e3f;
+}
+
+.btn-danger:hover {
+  background: #d01739;
+  border: 1px solid #d01739;
+  color: #ffffff !important;
+}
+
+.btn-small {
+  padding: 6px 12px;
+  font-size: 0.8125rem;
+  min-height: 32px;
+}
+
+.btn-large {
+  padding: 10px 20px;
+  font-size: 0.9375rem;
+  min-height: 40px;
+  font-weight: 600;
+}
+
+/* Ensure button text is always visible */
+button {
+  color: inherit;
+}
+
+button:hover {
+  color: inherit;
+}
+
+/* Force all text to be dark on white background */
+* {
+  color: #1c1e21 !important;
+}
+
+/* Override for elements that should have specific colors */
+.btn-primary,
+.btn-primary:hover {
+  color: #ffffff !important;
+}
+
+.btn-success,
+.btn-success:hover {
+  color: #ffffff !important;
+}
+
+.btn-danger,
+.btn-danger:hover {
+  color: #ffffff !important;
+}
+
+.btn-secondary {
+  color: #1c1e21 !important;
+}
+
+.btn-secondary:hover {
+  color: #1c1e21 !important;
+}
+
+/* Special class for buttons that need black text on colored backgrounds */
+.btn-black-text,
+.btn-black-text:hover {
+  color: #1c1e21 !important;
+}
+
+/* Disabled button styles */
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn:disabled:hover {
+  background: inherit;
+  border-color: inherit;
+  color: inherit;
+}
+
+/* Form Controls - Google style */
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #1c1e21;
+  font-size: 0.875rem;
+}
+
+.form-input,
+.form-textarea,
+.form-select {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #dddfe2;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.9375rem;
+  background: #ffffff;
+  color: #1c1e21;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus {
+  border-color: #1877f2;
+  box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.2);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 100px;
+  line-height: 1.34;
+}
+
+/* Layout Utilities */
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.gap-2 {
+  gap: 8px;
+}
+
+.gap-4 {
+  gap: 16px;
+}
+
+.gap-6 {
+  gap: 24px;
+}
+
+/* Spacing */
+.mb-2 { margin-bottom: 8px; }
+.mb-4 { margin-bottom: 16px; }
+.mb-6 { margin-bottom: 24px; }
+.mt-2 { margin-top: 8px; }
+.mt-4 { margin-top: 16px; }
+.mt-6 { margin-top: 24px; }
+.p-4 { padding: 16px; }
+.p-6 { padding: 24px; }
+
+/* Header Styles - Facebook/Google inspired */
+.app-header {
+  background: #ffffff;
+  border-bottom: 1px solid #dadde1;
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.app-nav {
+  background: #f0f2f5;
+  border-bottom: 1px solid #dadde1;
+  padding: 8px 0;
+}
+
+/* Badge */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  background: #f1f5f9;
+  color: #475569;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border: 1px solid #e2e8f0;
+}
+
+.badge-primary {
+  background: #dbeafe;
+  color: #1e40af;
+  border: 1px solid #bfdbfe;
+}
+
+.badge-success {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 48px 16px;
+  background: #f0f2f5;
+  border: 1px solid #dadde1;
+  border-radius: 8px;
+  color: #65676b;
+}
+
+.empty-state-icon {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+  color: #8a8d91;
+}
+
+/* Song Item */
+.song-item {
+  background: #ffffff;
+  border: 1px solid #dadde1;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 8px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.song-item:hover {
+  border-color: #1877f2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: #f0f2f5;
+}
+
+/* Audio Recorder */
+.audio-recorder {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 20px 0;
+}
+
+.recording-active {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+/* Upload Area */
+.upload-area {
+  border: 2px dashed #d1d5db;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  background: #f9fafb;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.upload-area:hover {
+  border-color: #2563eb;
+  background: #f0f9ff;
+}
+
+.upload-area.dragging {
+  border-color: #2563eb;
+  background: #dbeafe;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 16px;
+  }
+  
+  .card {
+    padding: 16px;
+  }
+  
+  .card-header {
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+  }
+  
+  h1 {
+    font-size: 2rem;
+  }
+  
+  .btn {
+    padding: 10px 16px;
+    font-size: 0.85rem;
+  }
+}
+
+/* Ensure everything is light */
+div, section, main, article, aside, header, footer, nav {
+  background-color: transparent;
+}
+
+/* Force light mode - override system dark mode */
+@media (prefers-color-scheme: dark) {
+  html, body, #root, .App {
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+    color: #2c3e50 !important;
+  }
+  
+  * {
+    background-color: transparent !important;
+  }
+  
+  html, body, #root, .App {
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+  }
+}
+
+/* Force all elements to have white or transparent backgrounds */
+div, section, main, article, aside, header, footer, nav, span, p, h1, h2, h3, h4, h5, h6 {
+  background-color: transparent !important;
+  color: #1c1e21 !important;
+}
+
+.container, .card, .btn, .form-input, .form-textarea, .form-select {
+  background-color: #ffffff !important;
+}
+
+/* Override any potential dark styles */
+.mac-card,
+.mac-container,
+.mac-btn,
+.mac-input,
+.mac-textarea,
+.mac-select {
+  background-color: #ffffff !important;
+}
